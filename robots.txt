@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://pifranet.github.io/pifra-salary-slip-deductions/sitemap.xml
+
